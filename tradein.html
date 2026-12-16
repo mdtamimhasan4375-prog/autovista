@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Value Your Trade-In — AutoVista Motors</title><meta name="description" content="Instant online trade-in estimate for your current car, then a written appraisal in 20 minutes valid for 7 days.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="tradein">
+<div id="site-header"></div>
+<div class="wrap page-hero"><span class="chip">Trade-in</span><h1 style="margin:.6rem 0">What's your car worth today?</h1>
+<p class="lead">An honest estimate in 30 seconds, based on live auction data and what similar cars actually sold for this month.</p></div>
+<section style="padding-top:2.2rem"><div class="wrap calc">
+ <form class="panel" id="ti-form"><h2>Your current car</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem">
+   <div class="field"><label>Make</label><input name="make" required placeholder="e.g. Kestrel"></div>
+   <div class="field"><label>Model</label><input name="model" required placeholder="e.g. S380"></div>
+   <div class="field"><label>Year</label><input name="year" type="number" min="1960" max="2026" required placeholder="2021"></div>
+   <div class="field"><label>Mileage</label><input name="miles" type="number" min="0" required placeholder="42,000"></div>
+   <div class="field"><label>Body type</label><select name="body"><option>SUV</option><option>Sedan</option><option>Hatchback</option><option>Coupe</option><option>Wagon</option><option>Convertible</option><option>Truck</option><option>Classic</option></select></div>
+   <div class="field"><label>Condition</label><select name="cond"><option>Excellent</option><option selected>Good</option><option>Fair</option><option>Poor</option></select></div>
+  </div>
+  <div class="field"><label>Email for your written valuation</label><input name="email" type="email" required placeholder="you@email.com"></div>
+  <button class="btn" style="width:100%;justify-content:center">Get my estimate</button>
+ </form>
+ <div>
+  <div class="panel" id="ti-result"><span class="chip">How it works</span>
+   <div style="display:grid;gap:1rem;margin-top:1.1rem">
+    <p><b>1 · Estimate online</b><br><span style="color:var(--mut)">Instant range from live market data — no email games, the number is on this page.</span></p>
+    <p><b>2 · 20-minute appraisal</b><br><span style="color:var(--mut)">Bring the car in (or we come to you within 15 miles). We check tyres, history and condition with you watching.</span></p>
+    <p><b>3 · Written offer, 7 days</b><br><span style="color:var(--mut)">Take it as part-exchange, sell to us outright, or walk away. The offer stands either way.</span></p>
+   </div>
+  </div>
+  <img src="images/707046.jpg" alt="Car on a country road" style="border-radius:var(--rad);margin-top:1.4rem;height:230px;width:100%;object-fit:cover">
+ </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cards3">
+ <div class="tile"><div class="ic">💵</div><h3>We buy cars outright</h3><p>Not buying from us? We'll still buy yours. Same-day bank transfer once paperwork is signed.</p></div>
+ <div class="tile"><div class="ic">📄</div><h3>Outstanding finance?</h3><p>We settle your existing loan directly with the lender and handle every form. Negative equity can roll into your next deal.</p></div>
+ <div class="tile"><div class="ic">⭐</div><h3>Top money for classics</h3><p>Heritage cars are appraised by our classic specialist — documented, matching-numbers cars earn a premium.</p></div>
+</div></div></section>
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>

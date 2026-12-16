@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory — AutoVista Motors</title><meta name="description" content="Browse new, certified, used and heritage cars at AutoVista Motors with live filters for body type, fuel, condition and budget.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="inventory">
+<div id="site-header"></div>
+<div class="wrap page-hero"><span class="chip">Inventory</span><h1 style="margin:.6rem 0">Every car on the forecourt</h1>
+<p class="lead">Transparent prices, real photos, monthly estimates on every card. Save favourites, compare up to three, and book a test drive in two taps.</p></div>
+<section style="padding-top:2.2rem"><div class="wrap layout">
+ <aside class="filters"><h3>Filter cars</h3>
+  <div class="field"><label>Search</label><input id="f-q" placeholder="Make, model, colour…"></div>
+  <div class="field"><label>Condition</label><select id="f-cond"></select></div>
+  <div class="field"><label>Body type</label><select id="f-body"></select></div>
+  <div class="field"><label>Fuel</label><select id="f-fuel"></select></div>
+  <div class="field"><label>Max budget · <span id="max-label">$260,000</span></label><input type="range" id="f-max" min="15000" max="260000" step="5000" value="260000"></div>
+  <button class="btn ghost" style="width:100%;justify-content:center" onclick="resetFilters()">Reset all filters</button>
+  <div class="panel" style="margin-top:1.2rem;padding:1.1rem"><h3>Can't find it?</h3><p style="color:var(--mut);font-size:.92rem;margin:.4rem 0 .8rem">Tell us the car you're hunting and we'll source it within our dealer network.</p><a class="btn small" href="contact.html">Ask us to source it</a></div>
+ </aside>
+ <div>
+  <div class="toolbar"><b id="count">Loading…</b>
+   <label style="margin:0">Sort by <select id="f-sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="miles">Lowest mileage</option><option value="year">Newest year</option></select></label>
+  </div>
+  <div class="grid" id="results"></div>
+ </div>
+</div></section>
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>

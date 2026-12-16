@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset password — AutoVista Motors</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="forgot">
+<div id="site-header"></div>
+<section><div class="wrap"><div class="auth panel">
+ <span class="chip">My AutoVista</span><h1 style="font-size:1.9rem;margin:.6rem 0">Reset your password</h1>
+ <p style="color:var(--mut);margin-bottom:1.4rem">Enter the email on your account and choose a new password.</p>
+ <form id="forgot-form">
+  <div class="field"><label>Email</label><input name="email" type="email" required placeholder="you@email.com" autocomplete="email"></div>
+  <div class="field"><label>New password (8+ characters)</label><input name="password" type="password" required minlength="8" placeholder="New password" autocomplete="new-password"></div>
+  <button class="btn" style="width:100%;justify-content:center">Update password</button>
+ </form>
+ <p style="text-align:center;margin-top:1.1rem;color:var(--mut)">Remembered it? <a href="login.html" style="color:var(--acc);font-weight:700">Sign in</a></p>
+</div></div></section>
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Car Finance Calculator — AutoVista Motors</title><meta name="description" content="Work out your monthly payment and get pre-qualified for car finance in minutes with no impact on your credit score.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="finance">
+<div id="site-header"></div>
+<div class="wrap page-hero"><span class="chip">Finance</span><h1 style="margin:.6rem 0">Know your monthly payment before you visit</h1>
+<p class="lead">Slide the numbers, see the real cost, then pre-qualify with a soft search that never touches your credit score.</p></div>
+<section style="padding-top:2.2rem"><div class="wrap calc">
+ <div class="panel"><h2>Payment calculator</h2>
+  <div class="field"><label>Car price · <span id="c-price-l">$45,000</span></label><input type="range" id="c-price" min="8000" max="260000" step="500" value="45000"></div>
+  <div class="field"><label>Deposit / trade-in · <span id="c-dep-l">$6,750</span></label><input type="range" id="c-dep" min="0" max="80000" step="250" value="6750"></div>
+  <div class="field"><label>Term · <span id="c-term-l">60 months</span></label><input type="range" id="c-term" min="12" max="72" step="12" value="60"></div>
+  <div class="field"><label>APR · <span id="c-apr-l">7.9%</span></label><input type="range" id="c-apr" min="3.9" max="19.9" step="0.1" value="7.9"></div>
+  <p style="color:var(--mut);font-size:.88rem">Representative example. Rates from 5.9% APR for excellent credit; your rate depends on your profile and the car. Finance is subject to status and affordability checks.</p>
+ </div>
+ <div class="panel" style="text-align:center"><span class="chip">Your estimate</span>
+  <div class="big-num" id="c-monthly" style="margin:.6rem 0 0">$0</div><p style="color:var(--mut)">per month</p>
+  <div style="text-align:left;margin-top:1.2rem">
+   <div class="kv"><span>Amount of credit</span><b id="c-loan">$0</b></div>
+   <div class="kv"><span>Total interest</span><b id="c-interest">$0</b></div>
+   <div class="kv"><span>Total payable</span><b id="c-total">$0</b></div>
+  </div>
+  <a class="btn" href="inventory.html" style="margin-top:1.3rem">Find cars in this budget</a>
+ </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap split">
+ <img src="images/248747.jpg" alt="Speedometer close-up">
+ <div><span class="chip">Pre-qualification</span><h2 style="margin:.6rem 0">Get approved before you shop</h2>
+ <p class="lead" style="margin-bottom:1.4rem">Two minutes, soft search only, answer within one working hour. Then shop knowing exactly what you can spend.</p>
+ <form id="prequal" class="panel">
+  <div class="field"><label>Full name</label><input name="name" required placeholder="Your name"></div>
+  <div class="field"><label>Email</label><input name="email" type="email" required placeholder="you@email.com"></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+   <div class="field"><label>Monthly income</label><input name="income" type="number" min="0" required placeholder="$4,500"></div>
+   <div class="field"><label>Credit profile</label><select name="credit"><option>Excellent (720+)</option><option>Good (660–719)</option><option>Fair (600–659)</option><option>Rebuilding (&lt;600)</option></select></div>
+  </div>
+  <button class="btn" style="width:100%;justify-content:center">Check my eligibility</button>
+  <p style="color:var(--mut);font-size:.85rem;text-align:center;margin-top:.6rem">Soft search only — no impact on your credit score.</p>
+ </form></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cards3">
+ <div class="tile"><div class="ic">🏦</div><h3>14 lender panel</h3><p>From prime banks to specialist lenders, we match your profile to the sharpest rate instead of one-size-fits-all.</p></div>
+ <div class="tile"><div class="ic">📉</div><h3>No early-settlement fees</h3><p>Overpay or settle early whenever you like. Interest is calculated daily, so extra payments always save you money.</p></div>
+ <div class="tile"><div class="ic">🤝</div><h3>First-time buyer programme</h3><p>No credit history? Our starter plans from $199/month build your score while you drive, with a co-signer option.</p></div>
+</div></div></section>
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>

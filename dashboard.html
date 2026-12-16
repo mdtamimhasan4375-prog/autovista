@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My AutoVista — Dashboard</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="dashboard">
+<div id="site-header"></div>
+<div class="wrap page-hero"><span class="chip">My AutoVista</span>
+<h1 style="margin:.6rem 0">Hello, <span id="dash-name">driver</span></h1>
+<p class="lead" id="dash-meta"></p></div>
+<section style="padding-top:2rem"><div class="wrap dash">
+ <aside class="side">
+  <a href="#favourites" class="on">♥ Saved cars</a>
+  <a href="#bookings">📅 My bookings</a>
+  <a href="#enquiries">✉️ Enquiries</a>
+  <a href="#tradeins">🔁 Trade-in valuations</a>
+  <a href="#profile">👤 Profile</a>
+  <a href="inventory.html">🚗 Browse inventory</a>
+  <button class="btn ghost small" id="logout" style="width:100%;justify-content:center;margin-top:1rem">Sign out</button>
+ </aside>
+ <div style="display:grid;gap:2.6rem">
+  <div id="favourites"><h2>Saved cars</h2><div class="grid" id="dash-favs" style="margin-top:1rem"></div></div>
+  <div id="bookings"><h2>Test drives, reservations & service</h2><div id="dash-bookings" style="margin-top:1rem"></div></div>
+  <div id="enquiries"><h2>Enquiries</h2><div id="dash-enquiries" style="margin-top:1rem"></div></div>
+  <div id="tradeins"><h2>Trade-in valuations</h2><div id="dash-tradeins" style="margin-top:1rem"></div></div>
+  <div id="profile"><h2>Profile</h2>
+   <form class="panel" id="profile-form" style="margin-top:1rem;max-width:520px">
+    <div class="field"><label>Full name</label><input name="name" required></div>
+    <div class="field"><label>Phone</label><input name="phone" type="tel" pattern="[0-9+()\- ]{7,}"></div>
+    <button class="btn">Save changes</button>
+   </form></div>
+ </div>
+</div></section>
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>

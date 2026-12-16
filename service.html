@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service & Repairs — AutoVista Motors</title><meta name="description" content="Book servicing, MOT-style inspections, brakes, tyres and diagnostics with factory-trained technicians and courtesy cars.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="service">
+<div id="site-header"></div>
+<div class="wrap page-hero"><span class="chip">Service centre</span><h1 style="margin:.6rem 0">Care that keeps your car feeling new</h1>
+<p class="lead">Factory-trained technicians, genuine parts, a video health check on every visit — and a courtesy car waiting when you need one.</p></div>
+<section style="padding-top:2.2rem"><div class="wrap"><div class="cards3">
+ <div class="tile"><div class="ic">🔧</div><h3>Interim service</h3><p>Oil & filter, 40-point check, fluid top-ups, tyre pressures.</p><div class="price" style="margin-top:.8rem">$129</div><p>Every 6 months / 6,000 mi</p></div>
+ <div class="tile" style="border-color:var(--acc)"><div class="ic">🛠</div><h3>Full service</h3><p>Everything in Interim plus air & cabin filters, brake strip-down, diagnostics scan.</p><div class="price" style="margin-top:.8rem">$249</div><p>Every 12 months / 12,000 mi · most popular</p></div>
+ <div class="tile"><div class="ic">🏁</div><h3>Major service</h3><p>Full service plus spark plugs, brake fluid, coolant and transmission fluid.</p><div class="price" style="margin-top:.8rem">$429</div><p>Every 24 months / 24,000 mi</p></div>
+ <div class="tile"><div class="ic">🛞</div><h3>Tyres & alignment</h3><p>All major brands fitted same-day, laser alignment and TPMS reset included.</p><div class="price" style="margin-top:.8rem">from $89</div><p>Per tyre, fitted & balanced</p></div>
+ <div class="tile"><div class="ic">🛑</div><h3>Brakes</h3><p>Pads, discs and fluid with a free brake health report and photos of the old parts.</p><div class="price" style="margin-top:.8rem">from $149</div><p>Per axle, parts & labour</p></div>
+ <div class="tile"><div class="ic">❄️</div><h3>Air-conditioning</h3><p>Re-gas, leak test and antibacterial clean so summer drives stay cool.</p><div class="price" style="margin-top:.8rem">$99</div><p>While-you-wait, 45 minutes</p></div>
+</div></div></section>
+<section style="padding-top:0"><div class="wrap split">
+ <img src="images/3807329.jpg" alt="Technician servicing a car in the AutoVista workshop">
+ <div><span class="chip">Book online</span><h2 style="margin:.6rem 0">Reserve your slot</h2>
+ <form id="service-form" class="panel">
+  <div class="field"><label>Your name</label><input name="name" required placeholder="Full name"></div>
+  <div class="field"><label>Car (make & model)</label><input name="car" required placeholder="e.g. 2022 Kestrel S450"></div>
+  <div class="field"><label>Service needed</label><select name="service"><option>Interim service — $129</option><option>Full service — $249</option><option>Major service — $429</option><option>Tyres & alignment</option><option>Brakes</option><option>Air-conditioning — $99</option><option>Diagnostics / warning light</option><option>Other repair</option></select></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+   <div class="field"><label>Date</label><input type="date" name="date" id="s-date" required></div>
+   <div class="field"><label>Drop-off time</label><select name="time"><option>08:00</option><option>09:30</option><option>11:00</option><option>13:30</option><option>15:30</option></select></div>
+  </div>
+  <label class="cmp-check" style="margin-bottom:1rem"><input type="checkbox" name="courtesy" checked> I need a courtesy car</label>
+  <button class="btn" style="width:100%;justify-content:center">Book my service</button>
+  <p style="color:var(--mut);font-size:.85rem;text-align:center;margin-top:.6rem">Free wash & vacuum with every booking.</p>
+ </form></div>
+</div></section>
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>
